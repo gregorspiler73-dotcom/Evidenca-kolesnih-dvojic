@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unpack project
-        run: unzip -q EvidencaKolesnihDvojic_zacetni_projekt.zip -d project
+        run: unzip -q unzip -q EvidencaKolesnihDvojic_popravljen_projekt.zip -d project
 
       - name: Find project
         run: |
